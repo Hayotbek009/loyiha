@@ -10,16 +10,16 @@ h1 {
     min-width: 10px;
 
 }
-p{
+
+p {
     gap: 12px;
     color: rgb(12, 9, 1);
-    
+
 }
 
 .img {
     width: 100%;
     height: 100%;
-    margin: 0 auto;
     border: 2px solid rgb(18, 18, 95);
     border-radius: 5px;
     border-width: 45em;
